@@ -1,1 +1,1 @@
-[BakaFactory ABC LE SE.7z](https://drive.google.com/file/d/17Ox4I4P0rJUIHCPltum-iq8JTBx-vA9j/view)](https://drive.google.com/file/d/17Ox4I4P0rJUIHCPltum-iq8JTBx-vA9j/view)
+[BakaFactory ABC LE SE.7z](https://drive.google.com/file/d/17Ox4I4P0rJUIHCPltum-iq8JTBx-vA9j/view)]
