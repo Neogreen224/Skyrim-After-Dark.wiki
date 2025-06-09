@@ -6,3 +6,4 @@
 1. [ASL SLSO Sound Effects.7z](https://www.loverslab.com/files/file/27407-sexlab-anim-stage-labels/?do=download)
 1. [SLAnimStageLabels.7z](https://www.loverslab.com/files/file/27407-sexlab-anim-stage-labels/?do=download)
 1. [Devious Devices NG 0.4.1](https://www.loverslab.com/files/file/29779-devious-devices-ng/?do=download)
+1. [High poly Head SMP 0.25](https://www.loverslab.com/files/file/37160-high-poly-head-smp/?do=download)
