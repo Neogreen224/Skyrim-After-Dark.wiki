@@ -8,4 +8,4 @@
 1. [Devious Devices NG 0.4.1](https://www.loverslab.com/files/file/29779-devious-devices-ng/?do=download)
 1. [High poly Head SMP 0.25](https://www.loverslab.com/files/file/37160-high-poly-head-smp/?do=download)
 1. [Sex Lab Creature Animation Remover 7.z](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download)
-1. [Sex Lab HumanAnimation Remover 7.z](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download)
+1. [Sex Lab Human Animation Remover 7.z](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download)
